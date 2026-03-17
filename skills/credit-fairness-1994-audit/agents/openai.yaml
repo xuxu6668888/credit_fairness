@@ -1,0 +1,4 @@
+interface:
+  display_name: "Credit Fairness 1994 Audit"
+  short_description: "Fairness metrics plus SHAP decline reports for 1994 datasets"
+  default_prompt: "Run a 1994-context fairness audit on German Credit and Adult Income with 100 random samples each, then output metrics and SHAP explanation reports."

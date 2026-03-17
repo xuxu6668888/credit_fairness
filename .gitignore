@@ -1,0 +1,27 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyc.*
+
+# Virtual environments and tooling caches
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime and editor files
+.tmp_runtime/
+tmp/
+.trae/
+
+# Generated artifacts
+SHAP-REPORT/
+results/artifacts/
+results/audit_bundle/
+
+# Local archives
+*.zip
+
+# OS files
+Thumbs.db
+.DS_Store

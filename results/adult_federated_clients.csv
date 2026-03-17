@@ -1,0 +1,4 @@
+﻿client_id,sample_count,positive_rate,sensitive_distribution,hours_per_week_min,hours_per_week_max,hours_per_week_mean,missing_sensitive_groups
+client_0,10420,0.12859884836852206,"{""Female"": 4928, ""Male"": 5492}",1.0,40.0,29.615834932821496,[]
+client_1,10419,0.21201650830214033,"{""Female"": 3361, ""Male"": 7058}",40.0,40.0,40.0,[]
+client_2,10419,0.3771955082061618,"{""Female"": 2051, ""Male"": 8368}",40.0,99.0,51.97005470774546,[]

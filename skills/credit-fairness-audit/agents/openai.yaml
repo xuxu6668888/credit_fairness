@@ -1,0 +1,7 @@
+interface:
+  display_name: "Credit Fairness Audit"
+  short_description: "Audit saved fairness artifacts and build thesis-ready reports"
+  default_prompt: "Use $credit-fairness-audit to audit saved validation/test artifacts, select representative validation cases, and produce a defense-ready fairness bundle without retraining models."
+
+policy:
+  allow_implicit_invocation: true
